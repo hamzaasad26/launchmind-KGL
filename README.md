@@ -223,12 +223,6 @@ launchmind-KGL/
 └── README.md                 # This file
 ```
 
----
-
-## Links
-
-- **GitHub Repository:** https://github.com/tabidah-usmani/launchmind-KGL
-- **GitHub PR created by Engineer Agent:** https://github.com/tabidah-usmani/launchmind-KGL/pull/88
 
 ### Slack Bot in Action
 
@@ -239,15 +233,5 @@ The LaunchMind bot posts two messages to the `#launches` channel during each run
 
 Both messages use Slack Block Kit formatting.
 
----
 
-## Team
-
-| Member | Agent(s) | Responsibility |
-|---|---|---|
-| Tabidah Usmani | CEO Agent | Orchestration, task decomposition, LLM review, feedback loops |
-| Umema Asher | Product Agent + Engineer Agent | Product spec generation, HTML landing page, GitHub integration |
-| Hamza Asad | Marketing Agent + QA Agent | Marketing copy, email, Slack posting, QA review |
-
----
 
